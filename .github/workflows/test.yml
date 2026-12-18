@@ -20,4 +20,4 @@ jobs:
         id: go
 
       - name: test
-        run: go test -v ./pkg/optionb
+        run: go test -v
