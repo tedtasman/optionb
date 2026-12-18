@@ -1,8 +1,9 @@
 package optionb_test
 
 import (
-	"optionb/pkg/optionb"
 	"testing"
+
+	"github.com/tedtasman/optionb/pkg/optionb"
 )
 
 // ParseArguments
