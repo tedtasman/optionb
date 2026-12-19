@@ -4,9 +4,11 @@ import "fmt"
 
 // Parses a slice of arguments as options.
 // Returns the remaining arguments after all options have been consumed.
+// Errors if
 func (g *Group) ParseArguments(args []string) ([]string, error) {
+	// not necessarily an error if empty
 	if len(args) == 0 {
-		return args, fmt.Errorf("Cannot parse empty argument slice")
+		return args, nil
 	}
 	moreOpts := true
 	for moreOpts {
