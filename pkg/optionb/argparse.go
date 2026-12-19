@@ -37,6 +37,9 @@ func NextArg(args []string) []string {
 // Parses an argument as a flag.
 // Returns the sliced argument list and an error, if any.
 func (g *Group) parseFlag(args []string) ([]string, error) {
+	if len(args) == 0 {
+		return args, nil
+	}
 	switch kind(args[0]) {
 	case shortFlag:
 		args, err := g.parseShort(args[0][1:], NextArg(args))
