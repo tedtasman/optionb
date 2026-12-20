@@ -63,7 +63,7 @@ func (g *Group) parseShort(chars string, args []string) ([]string, error) {
 		// only maybe string on last char
 		args, err = g.matchShort(char, args, i == len(chars)-1)
 		if err != nil {
-			return args, fmt.Errorf("unknown option: '%d'", char)
+			return args, fmt.Errorf("unknown option: '%s'", string(char))
 		}
 	}
 
@@ -117,5 +117,5 @@ func (g *Group) matchShort(char rune, args []string, maybeString bool) ([]string
 			return args, nil
 		}
 	}
-	return args, fmt.Errorf("unknown option: %d", char)
+	return args, fmt.Errorf("unknown option: %s", string(char))
 }
