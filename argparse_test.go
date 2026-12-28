@@ -3,7 +3,7 @@ package optionb_test
 import (
 	"testing"
 
-	"github.com/tedtasman/optionb/pkg/optionb"
+	"github.com/tedtasman/optionb"
 )
 
 // ParseArguments

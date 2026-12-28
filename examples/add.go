@@ -3,7 +3,7 @@ package examples
 import (
 	"fmt"
 
-	"github.com/tedtasman/optionb/pkg/optionb"
+	"github.com/tedtasman/optionb"
 )
 
 const (
